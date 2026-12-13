@@ -12,19 +12,35 @@ tags = [
     "Profile"
 ]
 +++
+{{< notice info "Work Experience" >}}
+## Software Engineer at Microsoft
+`[Current]`
+
+- Develop production AI to help engineers triage Windows hardware test logs.
+- Build a platform for engineering teams to use AI agents in Azure DevOps.
+- Collaborate across teams on Windows hardware validation and help partners get started with debugging tools.
+
+{{< /notice >}}
+
 {{< notice info "Education" >}}
 ## Computer Science, North Carolina State University
-`[August 2022 - Current]`
+`[August 2022 - May 2024]`
 
 Master's in Computer Science.
 
 {{< /notice >}}
 
 {{< notice info "Work Experience" >}}
+## Software Development at Amazon
+`[May 2023 - August 2023]`
+
+Added optical character recognition (OCR) to a mobile app to reduce manual data entry.
+
+{{< /notice >}}
+
+{{< notice info "Work Experience" >}}
 ## Consultant at Microsoft
 `[February 2022 - July 2022]`
-
-`asp.net` `angular` `c#` `devops` `azure` `kubernetes`
 
 At Microsoft, as a Technology Consultant, I was involved in the development and deployment of Azure cloud solutions and working with customers to aid them in their digital transformation journey.
 
@@ -97,8 +113,6 @@ Accessibility in the technology field, why it is important, and how we included 
 {{< notice info "Work Experience" >}}
 ## Associate Consultant II at Microsoft
 `[May 2020 - February 2022 (1 Year, 10 Months)]`
-
-`asp.net` `angular` `c#` `devops` `azure` `kubernetes`
 
 I worked on development of Azure Cloud Solutions, including the frontend web applications using Angular and the backend APIs using C#, Azure SQL, Azure App Service.
 I worked on cloud governance using Azure Policy for a banking customer.
