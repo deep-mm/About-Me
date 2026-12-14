@@ -13,6 +13,7 @@
           </h1>
         </div>
         <div class="post-meta">
+          {{- if not .Date.IsZero }}
           <div class="date">
             <span class="posted-on">
               <i class="fa fa-calendar" aria-hidden="true"></i>
@@ -21,6 +22,7 @@
               </time>
             </span>
           </div>
+          {{- end }}
           {{ with .Page.Params.Authors }}{{ partial "taxonomy/authors.html" . }}{{ end }}
           {{ with .Page.Params.Categories }}{{ partial "taxonomy/categories.html" . }}{{ end }}
           {{ with .Page.Params.Tags }}{{ partial "taxonomy/tags.html" . }}{{ end }}
