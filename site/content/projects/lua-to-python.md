@@ -6,6 +6,8 @@ description = "A team project that ports a Lua data analysis tool to a tested Py
 tags = ["python", "data-analysis"]
 +++
 
-We ported a Lua data analysis tool to Python. The package reads tabular data and summarizes numeric and categorical columns. It includes a command-line test runner, automated unit tests, and a GitHub Actions workflow that generates documentation.
+We ported a Lua data analysis tool into a Python package for exploring CSV data. The package treats numeric and categorical columns differently: it reports a median and a measure of spread for numbers, and uses the most common value and entropy to summarize categories.
+
+The repository includes sample data, a command-line test runner, and unit tests. A GitHub Actions workflow generates the package documentation from the code.
 
 **Repository:** [Lua to Python](https://github.com/deep-mm/SE-LUA-To-Python)

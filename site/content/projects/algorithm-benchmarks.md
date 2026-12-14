@@ -5,7 +5,10 @@ description = "Two coursework projects comparing sorting and minimum spanning tr
 tags = ["algorithms", "java"]
 +++
 
-These two coursework projects compare classic algorithms on different inputs. The sorting project compares insertion sort, merge sort, and quicksort using repeatable experiments. The graph project compares Prim-Jarnik, Kruskal, and Boruvka implementations for finding minimum spanning trees.
+These two Java coursework projects use the same inputs to compare different ways of solving a problem, so the results don't depend on which test data each implementation sees.
+
+- **Sorting:** We compared insertion sort, merge sort, and quicksort. The repository includes saved inputs, a random-input generator, and scripts that run experiments and save results as CSV files.
+- **Minimum spanning trees:** We ran Prim-Jarnik, Kruskal, and Boruvka on graph files. The programs write the resulting tree separately from its total weight, runtime, and comparison count, so the tree and the measurements can be examined independently.
 
 {{< notice info "Project Artifacts & Details" >}}
 **Sorting:** [Repository](https://github.com/deep-mm/Analysis-Sorting-Algorithms) · [Report](https://github.com/deep-mm/Analysis-Sorting-Algorithms/blob/main/Program_Report_1.pdf)
