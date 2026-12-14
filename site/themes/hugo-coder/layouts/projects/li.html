@@ -1,4 +1,4 @@
 <li>
-  <span class="date">{{ .Date.Format ( "January, 2006" ) }}</span>
+  <span class="date">{{ if not .Date.IsZero }}{{ .Date.Format ( "January, 2006" ) }}{{ end }}</span>
   <a class="title" href="{{ .Params.externalLink | default .RelPermalink }}">{{ .Title }}</a>
 </li>
