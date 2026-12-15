@@ -1,11 +1,11 @@
 <div class="tags">
   <i class="fa fa-tag" aria-hidden="true"></i>
-  {{- range $index, $el := . -}}
+  {{- range $index, $label := .labels -}}
     {{- if gt $index 0 }}
       <span class="separator">•</span>
     {{- end }}
     <span class="tag">
-      <a href="{{ ( printf "tags/%s/" ( . | urlize ) ) | relLangURL }}">{{ . }}</a>
+      <a href="{{ with $.terms }}{{ replace (index . $index).RelPermalink "#" "%23" }}{{ else }}{{ ( printf "tags/%s/" ( $label | urlize ) ) | relLangURL }}{{ end }}">{{ $label }}</a>
     </span>
   {{- end -}}
 </div>

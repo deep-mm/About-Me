@@ -9,7 +9,7 @@ tags = [
 ]
 +++
 
-![FeaturedImage](/images/projects/p3-architecture.jpg)
+![Potential Performance Predictor architecture diagram](/images/projects/p3-architecture.jpg)
 
 ## Introduction
 
@@ -89,7 +89,7 @@ This dataset provides relatable attributes like Department, Education, Environme
 
 ---
 
-## Conslusion
+## Conclusion {#conslusion}
 
 ---
 

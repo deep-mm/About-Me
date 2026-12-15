@@ -17,7 +17,7 @@ tags = [
 
 ---
 
-This project is a personal profile static website created with the help of [Hugo](https://gohugo.io) static site generator, using [hugo-coder](https://themes.gohugo.io/hugo-coder/) theme.
+This project is a personal profile static website created with the help of the [Hugo](https://gohugo.io) static site generator, using the [Hugo Coder](https://themes.gohugo.io/themes/hugo-coder/) theme.
 
 {{< figure src="/images/frontpage.png" link="https://deepmehta.co.in" alt="Screenshot of front page of website" >}}
 

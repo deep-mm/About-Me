@@ -2,7 +2,7 @@
 author = "Deep Mehta"
 title = "QnA - PlugnPlay"
 date = "2022-01-05"
-description = "This is a reusable IP that can be used to publish your customized QnA bot for free in less than 10 minutes."
+description = "A customizable FAQ bot built with the former Azure QnA Maker service."
 tags = [
     "github",
     "azure",
@@ -14,13 +14,13 @@ tags = [
 ]
 +++
 
-[![FeaturedImage](/images/projects/qna_main.png)](https://yoururl.tech/qnayt)
+![Architecture overview for the PlugnPlay QnA bot](/images/projects/qna_main.png)
 
 ## Introduction
 
 ---
 
-The QnA Maker is intended to behave as a reusable IP that can be used to deploy a **customized QnA Bot Service** onto any Azure subscription for **free**. It just takes about **10 minutes** to have your personalized QnA Bot up and running.
+This project demonstrated how to deploy a customizable FAQ bot using Azure QnA Maker. QnA Maker has been retired, so the examples below document the original implementation rather than a current deployment guide. For a new project, see [Azure custom question answering](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/overview).
 
 ## Project Details
 
@@ -53,7 +53,7 @@ The Backend language service and knowledge base initialization is automated usin
 
 The [deploy.json](https://github.com/deep-mm/QnA-Service-PlugnPlay/blob/main/ARM_Template/deploy.json) ARM Template deploys the language service and search service. As an output of this ARM template we get the subscription key to the language service which we store as GitHub secret to be used in other workflows.
 
-The [createLanguageProject.ps1](https://github.com/deep-mm/QnA-Service-PlugnPlay/blob/main/.github/scripts/createLanguageProject.ps1) script is used to initialize the knowledge base with predefined [witty chit-chat](https://qnamakerstore.blob.core.windows.net/qnamakerdata/editorial/english/qna_chitchat_witty.tsv) QnA pairs.
+The [createLanguageProject.ps1](https://github.com/deep-mm/QnA-Service-PlugnPlay/blob/main/.github/scripts/createLanguageProject.ps1) script initialized the knowledge base with predefined witty chit-chat pairs. The original sample download is no longer publicly accessible.
 
 With this, now we have our default QnA service up and running.
 
@@ -74,11 +74,11 @@ The knowledge base can be explored and tested in the [Language Studio](https://l
 The frontend here is of 2 different types:
 
 1. [GitHub Issues Bot](https://github.com/deep-mm/QnA-Service-PlugnPlay/issues/1) (Doesn't require any additional infrastructure)
-The github workflow [GH-Issue-Bot](https://github.com/deep-mm/QnA-Service-PlugnPlay/blob/main/.github/workflows/gh-issue-bot.yml) continuously listens for issue comments, and if there is a comment starting with @bot, it calls the QnA API and gets the answer and then replies to that issue. The list of language service REST API can be found here [Question Answering APIs](https://docs.microsoft.com/en-us/rest/api/cognitiveservices/questionanswering/question-answering-projects).
+The [GH-Issue-Bot workflow](https://github.com/deep-mm/QnA-Service-PlugnPlay/blob/main/.github/workflows/gh-issue-bot.yml) listened for issue comments starting with `@bot`, called the QnA API, and posted the answer back to the issue. The [current question answering REST API](https://learn.microsoft.com/en-us/rest/api/language/question-answering/question-answering/get-answers) documents the replacement service.
 
     ![GitHub Issue Bot](/images/projects/qna_issue_bot.png)
 
-2. [Azure Bot Service](https://yoururl.tech/bot) (Required infrastructure)
+2. Azure Bot Service (required infrastructure; original demo no longer available)
 The Azure Bot service is an easy to deploy service and can be used across various channels including Web chat, Microsoft Teams, Twilio etc. In the backend it also does the same task of reaching out to the QnA service and getting back the answers.
 
     ![Azure Bot Service](/images/projects/qna_azure_bot.png)
@@ -87,15 +87,11 @@ The Azure Bot service is an easy to deploy service and can be used across variou
 
 ---
 
-We saw what it is, and I am sure you must be curious as to how you can use this IP to deploy your own QnA bot.
-Lets find out!
-
-Following steps needs to be performed in order to deploy this:
+These are the original deployment steps, retained for reference. They are not instructions for deploying a new bot today.
 
 1. Download the Release v1 code from here [Download](https://github.com/deep-mm/QnA-Service-PlugnPlay/archive/refs/tags/v1.zip)
 2. Create a GitHub repository and upload the downloaded code there.
 3. Ensure you have an active azure account and subscription, if not you can create one here: [Create Azure Account for Free](https://azure.microsoft.com/en-in/free/).
-> This wont cost you anything, since the services we will be deploying are under the free tier.
 4. Add the following secrets in your GitHub repository
 
     ![GitHub Secrets](/images/projects/qna_secrets.png)
@@ -128,13 +124,7 @@ To deploy the **Azure Bot service**
 That's it! We have our bot up and running.
 Simply go to the web app bot resource, and select Test in Web Chat. Now you will be able to test your question answers here.
 
-Thus we saw how easy it is to deploy your customized QnA bot for free. Now that you have the base ready, you can use this to customize as per your requirements.
-
 {{< notice info "Project Artifacts & Details" >}}
-**Youtube Video:** [Deploy a Personal QnA Bot for free in 15 minutes](https://yoururl.tech/qnayt)
-
-**Azure Bot Service:** [Azure Bot](https://yoururl.tech/bot)
-
 **GitHub Issues Bot:** [GitHub Issue Bot](https://github.com/deep-mm/QnA-Service-PlugnPlay/issues/1)
 
 **Repository** [https://github.com/deep-mm/QnA-Service-PlugnPlay](https://github.com/deep-mm/QnA-Service-PlugnPlay)

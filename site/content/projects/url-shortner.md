@@ -13,7 +13,7 @@ tags = [
 ]
 +++
 
-![FeaturedImage](/images/projects/url-shortner-main.png)
+![URL Shortener project overview](/images/projects/url-shortner-main.png)
 
 ## Introduction
 
@@ -38,8 +38,8 @@ The backend is hosted on Azure and contains following resources:
 
 The URL Shortener doesn't have a dedicated frontend, but instead is mainly accessible by 2 APIs:
 
-1. **GET** https://yoururl.tech/{encoded URL} - **UnAuthenticated** - This URL when called, decodes the encoded URL and redirects the user to the actual URL.
-2. **POST** https://yoururl.tech/addUrl - **Authenticated** - This URL when called adds the encoded & decoded url pair onto the Azure storage.
+1. `GET /{encoded-url}` (unauthenticated) resolves the short link and redirects to the original URL.
+2. `POST /addUrl` (authenticated) stores the mapping in Azure Storage.
 
 But, using the POST Api in day to day basis is not very accessible for end user.
 Thus I decided to go with **IPhone Shortcuts**. I created 2 shortcuts for this purpose, one to add url pairs, and other to retrieve and open webpage.
@@ -47,7 +47,7 @@ Thus I decided to go with **IPhone Shortcuts**. I created 2 shortcuts for this p
 ![iPhone Shortcuts](/images/projects/url-shorten-shortcuts.png)
 
 {{< notice info "Project Artifacts & Details" >}}
-**Website:** [yourURL](https://www.yoururl.tech)
+The hosted demo is no longer available.
 
 **Repository:** [https://github.com/deep-mm/URL-Shortner](https://github.com/deep-mm/URL-Shortner)
 

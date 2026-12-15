@@ -1,6 +1,7 @@
 +++
 author = "Deep Mehta"
 title = "Algorithm Benchmarks in Java"
+date = "2023-02-11"
 description = "Two coursework projects comparing sorting and minimum spanning tree algorithms."
 tags = ["algorithms", "java"]
 +++

@@ -14,7 +14,7 @@ tags = [
 ]
 +++
 
-[![FeaturedImage](/images/projects/autor_main.png)](https://yoururl.tech/svc)
+![AUTOR service management interface](/images/projects/autor_main.png)
 
 ## Introduction
 
@@ -114,8 +114,8 @@ The angular project can be found here: [service-center-app](https://github.com/d
 Finally, the entire system was hosted on the cloud to be consumed over the web.
 
 1. Database - Oracle - Hosted on NCSU servers
-2. Backend APIs - Java SpringBoot - Hosted on Azure (https://service-center-api.azurewebsites.net)
-3. Frontend APP - Angular - Hosted on Azure (https://service-center-app.azurewebsites.net/login)
+2. Backend API: Java Spring Boot on Azure App Service.
+3. Frontend: Angular on Azure App Service. The [original login page](https://service-center-app.azurewebsites.net/login) may be unavailable; the [frontend source](https://github.com/deep-mm/DBMS-Car-Service-Center/tree/main/service-center-app/src) is available.
 
 ## DevOps
 
@@ -126,11 +126,7 @@ Continuous deployment was set up as part of this project, where the SpringBoot A
 ---
 
 {{< notice info "Project Artifacts & Details" >}}
-**Website:** [https://yoururl.tech/svc](https://yoururl.tech/svc)
-
-**API:** [https://service-center-api.azurewebsites.net/](https://service-center-api.azurewebsites.net/)
-
-**Repository** [https://github.com/deep-mm/DBMS-Car-Service-Center](https://github.com/deep-mm/DBMS-Car-Service-Center)
+**Repository:** [AUTOR source code](https://github.com/deep-mm/DBMS-Car-Service-Center)
 
 **Technology:** SQL, Java, Angular, Azure, Oracle, GitHub-Actions
 {{< /notice >}}
