@@ -50,7 +50,7 @@ Uses Bluetooth for sensing proximity, which requires the least power as compared
 ![Oncue App Screens](/images/projects/oncue-app-screens.png)
 
 {{< notice info "Project Artifacts & Details" >}}
-**Website:** [Google Play Store](https://play.google.com/store/apps/details?id=com.codeadventure.oncue)
+The Google Play listing is no longer available.
 
 **Repository:** [https://github.com/deep-mm/Oncue](https://github.com/deep-mm/Oncue)
 

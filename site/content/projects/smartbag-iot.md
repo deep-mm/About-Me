@@ -1,6 +1,7 @@
 +++
 author = "Deep Mehta"
 title = "SmartBag IoT"
+date = "2018-11-04"
 description = "An Android companion app for an IoT hackathon prototype."
 tags = ["android", "iot"]
 +++

@@ -1,6 +1,7 @@
 +++
 author = "Deep Mehta"
 title = "SimpleDB Buffer Manager"
+date = "2022-11-18"
 description = "A Java database-systems coursework project on buffer lookup and reuse."
 tags = ["databases", "java"]
 +++

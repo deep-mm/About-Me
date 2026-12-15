@@ -14,7 +14,7 @@ tags = [
 ]
 +++
 
-![FeaturedImage](/images/projects/pass_main_screen.png)
+![Password Manager main screen](/images/projects/pass_main_screen.png)
 
 ## Introduction
 
@@ -70,7 +70,7 @@ The backend contains following resources:
 5. The secrets sent over the API are encrypted and can be decrytped only by the end application, thus there is no risk of security credentials leak over API calls.
 
 {{< notice info "Project Artifacts & Details" >}}
-**Website:** [Password Manager](https://thepasswordmanager.in/)
+The hosted demo is no longer available.
 
 **Repository (FrontEnd):** [https://github.com/deep-mm/PasswordManager-FrontEnd](https://github.com/deep-mm/PasswordManager-FrontEnd)
 

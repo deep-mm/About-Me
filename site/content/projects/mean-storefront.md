@@ -1,6 +1,7 @@
 +++
 author = "Deep Mehta"
 title = "MEAN Stack Storefront"
+date = "2019-04-10"
 description = "An online shopping prototype with an Angular frontend and an Express backend."
 tags = ["angular", "node.js", "mongodb"]
 +++

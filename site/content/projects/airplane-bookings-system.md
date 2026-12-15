@@ -12,7 +12,7 @@ tags = [
 ]
 +++
 
-[![FeaturedImage](/images/projects/abs_main.png)](https://yoururl.tech/abs)
+![Airplane Booking System home page](/images/projects/abs_main.png)
 
 ## Introduction
 
@@ -39,13 +39,7 @@ The Admin of the system can do all the tasks that the user can perform and in ad
 2. Create/Delete Users
 3. Get reservations for all users
 
-The system has been deployed on Heroku, and the hosted url is [yoururl.tech/abs](https://yoururl.tech/abs).
-
-The **Admin credentials** to access the system are:
-```
-Email: admin@abs.com
-Password: admin@123
-```
+The system was originally deployed on Heroku. The hosted demo is no longer available, but the source code is linked below.
 
 The application has following functionality:
 
@@ -75,7 +69,7 @@ For now the following considerations (edge cases) are implemented into the syste
 5. If a user is deleted then all reservations of that user are deleted.
 6. A Flight capacity can't be reduced below total number of existing reservations.
 
-## Ruby of Rails
+## Ruby on Rails {#ruby-of-rails}
 
 ---
 
@@ -88,9 +82,7 @@ The following Ruby on Rails concepts have been demonstrated as part of this proj
 5. RSpec Testing
 
 {{< notice info "Project Artifacts & Details" >}}
-**Website:** [yoururl.tech/abs](https://yoururl.tech/abs)
-
-**Repository** [https://github.com/deep-mm/Airplane-Booking-System](https://github.com/deep-mm/Airplane-Booking-System)
+**Repository:** [Airplane Booking System](https://github.com/deep-mm/Airplane-Booking-System)
 
 **Technology:** Ruby, Rails, Heroku
 {{< /notice >}}

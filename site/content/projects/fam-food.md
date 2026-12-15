@@ -33,7 +33,7 @@ The scope of this project covers, a suite of system, whereby a user that is the 
 Tools/Software used:
 
 {{< notice info "Project Artifacts & Details" >}}
-**Website:** [Google Play Store](https://play.google.com/store/apps/details?id=com.canteenautomation.famfood)
+The Google Play listing is no longer available.
 
 **Repository:** [https://github.com/deep-mm/FamFood](https://github.com/deep-mm/FamFood)
 

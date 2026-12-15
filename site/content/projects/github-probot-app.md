@@ -15,7 +15,7 @@ tags = [
 ]
 +++
 
-![FeaturedImage](/images/projects/Probot_Thumbnail.png)
+![GitHub App, Probot, and Azure Functions project thumbnail](/images/projects/Probot_Thumbnail.png)
 
 ## Introduction
 
@@ -35,7 +35,7 @@ In this section we will initialize a GitHub App with Probot and see it in action
 
 ---
 
-Initializing a Probot GitHub App requires installed node version to be greater than 10.0.0. You cam check this by using `node -v` command on your desktop. If needed you can always find the latest node version here: [NodeJS](https://nodejs.org/).
+Check your Node.js version with `node -v`, and refer to [Probot's development documentation](https://probot.github.io/docs/development/) for current requirements. You can download Node.js from the [official site](https://nodejs.org/).
 
 1. Follow the steps mentioned in the [Probot Documentation](https://probot.github.io/docs/development/#generating-a-new-app)
 

@@ -12,7 +12,7 @@ tags = [
 ]
 +++
 
-![FeaturedImage](/images/projects/finance_tracker_api.png)
+![Finance Tracker API documentation](/images/projects/finance_tracker_api.png)
 
 ## Introduction
 
@@ -89,9 +89,7 @@ The following steps were performed to develop and configure this app:
 ![Frontend UI](/images/projects/finance_tracker_frontend.png)
 
 {{< notice info "Project Artifacts & Details" >}}
-**Website:** [Finance Tracker APP](https://financetracker-app.azurewebsites.net/)
-
-**API:** [Finance Tracker API](https://financetracker-api.azurewebsites.net/swagger)
+The hosted app and API are no longer available.
 
 **Repository Frontend:** [https://github.com/deep-mm/FinancialTracker-Frontend](https://github.com/deep-mm/FinancialTracker-Frontend)
 
